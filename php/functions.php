@@ -271,14 +271,26 @@ class login_registration_class{
 		return $res;
 		
 	}
-	public function attn_all_student($date){
+		public function attn_all_student($date){
 		global $conn;
-		$res = $conn->query("select at_student.name, attn.*
-			from at_student
-			inner join attn
-			on at_student.st_id = attn.st_id
-			where at_date = '$date' ");
-		return $res;
+		$sql = "SELECT a.st_id, a.atten, a.at_date, s.name 
+				FROM attn a
+				INNER JOIN st_info s ON a.st_id = s.st_id
+				WHERE a.at_date = '$date'
+				ORDER BY s.name";
+		$result = $conn->query($sql);
+		return $result;
+	}
+
+		public function attn_all_student_by_course($date, $course_id){
+		global $conn;
+		$sql = "SELECT a.st_id, a.atten, a.at_date, s.name 
+				FROM attn a
+				INNER JOIN st_info s ON a.st_id = s.st_id
+				WHERE a.at_date = '$date' AND a.course_id = '$course_id'
+				ORDER BY s.name";
+		$result = $conn->query($sql);
+		return $result;
 	}
 	public function update_attn($date,$atten){
 		global $conn;

@@ -5,7 +5,6 @@
         <meta http-equiv="x-ua-compatible" content="ie=edge">
         <title><?php echo isset($pageTitle) ? $pageTitle : "Admin Panel"; ?></title>
         <meta name="description" content="University Management system">
-		<meta name="author" content="Md Abul Kalam">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <!-- Place favicon.ico in the root directory -->
 

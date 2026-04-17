@@ -24,7 +24,7 @@ include "php/headertop_admin.php";
 			<h3 style="color:#2c3e50;">👨‍🎓 Students</h3>
 			<p>Manage all students</p>
 			<a href="admin_all_student.php" style="background:#3498db; color:white; padding:8px 15px; text-decoration:none; border-radius:5px; display:inline-block; margin:5px;">View All</a>
-			<a href="admin_search_student.php" style="background:#2ecc71; color:white; padding:8px 15px; text-decoration:none; border-radius:5px; display:inline-block; margin:5px;">Add New</a>
+			<!--<a href="admin_search_student.php" style="background:#2ecc71; color:white; padding:8px 15px; text-decoration:none; border-radius:5px; display:inline-block; margin:5px;">Add New</a>-->
 		</div>
 		
 		<!-- Faculty Management Card -->
@@ -32,7 +32,7 @@ include "php/headertop_admin.php";
 			<h3 style="color:#2c3e50;">👨‍🏫 Faculty</h3>
 			<p>Manage all faculty</p>
 			<a href="admin_all_faculty.php" style="background:#3498db; color:white; padding:8px 15px; text-decoration:none; border-radius:5px; display:inline-block; margin:5px;">View All</a>
-			<a href="fct_reg.php" style="background:#2ecc71; color:white; padding:8px 15px; text-decoration:none; border-radius:5px; display:inline-block; margin:5px;">Add New</a>
+			<!--<a href="fct_reg.php" style="background:#2ecc71; color:white; padding:8px 15px; text-decoration:none; border-radius:5px; display:inline-block; margin:5px;">Add New</a> -->
 		</div>
 		
 		<!-- Course Management Card (NEW) -->
@@ -46,7 +46,7 @@ include "php/headertop_admin.php";
 	<h3 style="color:#2c3e50;">📊 Results</h3>
 	<p>Publish student results</p>
 	<a href="admin_publish_result.php" style="background:#9b59b6; color:white; padding:8px 15px; text-decoration:none; border-radius:5px; display:inline-block; margin:5px;">Publish Results</a>
-	<a href="admin_view_results.php" style="background:#3498db; color:white; padding:8px 15px; text-decoration:none; border-radius:5px; display:inline-block; margin:5px;">View All</a>
+	<!-- <a href="admin_view_results.php" style="background:#3498db; color:white; padding:8px 15px; text-decoration:none; border-radius:5px; display:inline-block; margin:5px;">View All</a> -->
 </div>
 		<!-- Attendance Management Card -->
 		<div style="background:#f8f9fa; border-radius:10px; padding:20px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
